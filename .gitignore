@@ -1,0 +1,16 @@
+.DS_Store
+.env
+bin/
+*.exe
+*.out
+*.test
+storage/logs/*.log
+storage/framework/cache/*
+!storage/framework/cache/.gitkeep
+storage/framework/sessions/*
+!storage/framework/sessions/.gitkeep
+storage/framework/down
+storage/database/*.db.json
+!storage/database/.gitkeep
+database/*.sqlite
+database/*.sqlite-*

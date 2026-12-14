@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ .Title }}</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 780px; margin: 48px auto; padding: 0 20px; color: #1e293b; }
+    h1 { color: #0f172a; margin-bottom: 6px; }
+    .subtitle { color: #475569; margin-bottom: 24px; }
+    ul { line-height: 1.8; }
+    code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>{{ .Title }} <small>v{{ .Version }}</small></h1>
+  <p class="subtitle">{{ .Subtitle }}</p>
+  <ul>
+    {{ range .Features }}
+      <li>{{ . }}</li>
+    {{ end }}
+  </ul>
+  <p>Health endpoint: <code>GET /health</code> · API endpoint: <code>GET /api/posts</code></p>
+</body>
+</html>
